@@ -57,19 +57,19 @@ Permitir que novos usuários se registrem na plataforma de maneira prática e se
 
 ---
 
-## 🛠 Requisitos Funcionais Atendidos  
+## Requisitos Funcionais Atendidos  
 - Cadastro de novos usuários.  
 - Validação de dados de entrada (email, CPF, senha).  
 
 ---
 
-## 📊 Cenários de Exemplo  
+## Cenários de Exemplo  
 
-### ✅ Cenário 1: Cadastro bem-sucedido  
+### Cenário 1: Cadastro bem-sucedido  
 **Entrada**: Nome: João Silva, Email: joao@email.com, CPF: 123.456.789-09, Senha: @Senha123  
 **Resultado esperado**: O sistema exibe a mensagem **"Cadastro realizado com sucesso!"** e redireciona para a página de login.  
 
-### ❌ Cenário 2: CPF inválido  
+### Cenário 2: CPF inválido  
 **Entrada**: Nome: João Silva, Email: joao@email.com, CPF: 123.456.789-00, Senha: @Senha123  
 **Resultado esperado**: O sistema exibe a mensagem **"CPF inválido. Por favor, insira um CPF válido."**.  
 
@@ -77,29 +77,3 @@ Permitir que novos usuários se registrem na plataforma de maneira prática e se
 
 ## Notas e Considerações   
 - Emails deverão seguir o padrão **nome@dominio.com**.  
-
----
-
-## Diagrama de Caso de Uso  
-
-```plaintext
-+----------------------------------+
-|          Usuário                 |
-|    (Aluno ou Professor)          |
-+----------------------------------+
-            |
-            v
-+-------------------------+
-| Acessa página "Cadastro"|
-+-------------------------+
-            |
-            v
-+-----------------------------+
-| Preenche formulário e envia |
-+-----------------------------+
-            |
-            v
-+-------------------------------+
-|  Sistema valida informações   |
-| e armazena no banco de dados  |
-+-------------------------------+
