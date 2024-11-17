@@ -5,17 +5,11 @@
 ## Descrição  
 O caso de uso descreve o processo pelo qual novos usuários (alunos ou professores) podem se cadastrar na plataforma educacional para acessar suas funcionalidades, como gerenciamento de aulas, materiais didáticos e avaliações.  
 
----
-
 ## Objetivo  
 Permitir que novos usuários se registrem na plataforma de maneira prática e segura, fornecendo informações pessoais e criando credenciais de acesso.  
 
----
-
 ## Atores Envolvidos  
 - **Usuário**: Aluno ou professor que deseja criar uma conta.    
-
----
 
 ## Fluxo Principal  
 
@@ -37,8 +31,6 @@ Permitir que novos usuários se registrem na plataforma de maneira prática e se
 5. Caso os dados estejam corretos, o sistema armazena as informações no banco de dados e exibe uma mensagem de sucesso: **"Cadastro realizado com sucesso!"**.  
 6. O usuário é redirecionado para a página de login.  
 
----
-
 ## Fluxos Alternativos  
 
 ### Dados inválidos no formulário  
@@ -49,19 +41,13 @@ Permitir que novos usuários se registrem na plataforma de maneira prática e se
 1. Se o email informado já estiver associado a outro usuário, o sistema exibe a mensagem: **"Este email já está cadastrado. Tente fazer login ou recuperar sua senha."**.  
 2. O processo de cadastro é interrompido.  
 
----
-
 ## Pós-condições  
 - O usuário será registrado na plataforma com um perfil (Aluno ou Professor).  
 - As informações do cadastro estarão armazenadas no banco de dados e disponíveis para futuras autenticações.  
 
----
-
 ## Requisitos Funcionais Atendidos  
 - Cadastro de novos usuários.  
 - Validação de dados de entrada (email, CPF, senha).  
-
----
 
 ## Cenários de Exemplo  
 
@@ -72,8 +58,6 @@ Permitir que novos usuários se registrem na plataforma de maneira prática e se
 ### Cenário 2: CPF inválido  
 **Entrada**: Nome: João Silva, Email: joao@email.com, CPF: 123.456.789-00, Senha: @Senha123  
 **Resultado esperado**: O sistema exibe a mensagem **"CPF inválido. Por favor, insira um CPF válido."**.  
-
----
 
 ## Notas e Considerações   
 - Emails deverão seguir o padrão **nome@dominio.com**.  
