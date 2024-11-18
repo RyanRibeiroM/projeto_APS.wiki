@@ -59,7 +59,7 @@
 **Notas e Considerações**   
 - Emails deverão seguir o padrão **nome@dominio.com**.  
 
---
+---
 
 ## Adicionar Tarefa para uma Turma
 
