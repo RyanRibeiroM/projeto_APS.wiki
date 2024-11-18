@@ -58,3 +58,71 @@
 **Resultado esperado**: O sistema exibe a mensagem **"CPF inválido. Por favor, insira um CPF válido."**.  
 **Notas e Considerações**   
 - Emails deverão seguir o padrão **nome@dominio.com**.  
+
+--
+
+##Adicionar Tarefa para uma Turma
+
+**Identificação**
+
+- **Nome:** Adicionar Tarefa para uma Turma
+- **Ator Principal:** Professor
+- **Atores Secundários:** Sistema Educacional, Banco de Dados
+- **Descrição:** Este caso de uso descreve o processo pelo qual um professor adiciona uma nova tarefa para uma turma, especificando detalhes como título, descrição, prazo e anexos.
+
+**Fluxo Principal**
+
+1. O professor acessa o sistema educacional e realiza login.
+2. O sistema valida as credenciais e exibe o painel principal.
+3. O professor navega até a seção "Minhas Turmas" e seleciona a turma desejada.
+4. O professor clica na opção "Adicionar Tarefa".
+5. O sistema exibe um formulário para o cadastro da nova tarefa.
+6. O professor preenche os seguintes campos no formulário:
+   - **Título da Tarefa:** Nome que identifica a tarefa.
+   - **Descrição:** Detalhes e orientações para os alunos.
+   - **Prazo de Entrega:** Data e hora limite para envio da tarefa.
+   - **Anexos:** Arquivos relacionados à tarefa (opcional).
+7. O professor clica no botão "Salvar Tarefa".
+8. O sistema valida os dados fornecidos:
+   - Todos os campos obrigatórios estão preenchidos.
+   - A data e hora do prazo são válidas.
+   - Os anexos, se fornecidos, estão no formato e tamanho permitidos.
+9. O sistema salva a tarefa no banco de dados e associa a tarefa à turma selecionada.
+10. O sistema notifica os alunos da turma sobre a nova tarefa.
+
+**Fluxos Alternativos**
+
+**A1: Dados inválidos no formulário**
+
+1. O sistema detecta campos obrigatórios não preenchidos ou dados inválidos.
+2. O sistema exibe mensagens de erro indicando os problemas.
+3. O professor corrige os dados e tenta salvar novamente.
+
+**A2: Falha no upload de anexos**
+
+1. O sistema detecta falha no envio de um ou mais anexos.
+2. O sistema exibe uma mensagem informando o problema.
+3. O professor pode tentar o envio novamente ou optar por salvar a tarefa sem anexos.
+
+**A3: Sessão expirada**
+
+1. A sessão do professor expira antes de salvar a tarefa.
+2. O sistema redireciona o professor para a tela de login.
+3. Após novo login, o sistema permite continuar o processo de onde parou.
+
+**Requisitos Especiais**
+
+- O sistema deve permitir anexos com tamanho máximo de 10 MB.
+- Notificações para os alunos devem ser enviadas instantaneamente após o cadastro da tarefa.
+- O formulário deve validar os dados em tempo real para facilitar a correção de erros.
+
+**Pré-condições**
+
+- O professor deve estar autenticado no sistema.
+- A turma selecionada deve estar cadastrada e ativa no sistema.
+
+**Pós-condições**
+- A tarefa é registrada no banco de dados e vinculada à turma selecionada.
+- Os alunos são notificados sobre a nova tarefa.
+
+---
