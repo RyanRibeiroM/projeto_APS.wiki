@@ -2,9 +2,9 @@
 
 ## Cadastro de Usuário
 
-**Descrição**:O caso de uso descreve o processo pelo qual novos usuários (alunos ou professores) podem se cadastrar na plataforma educacional para acessar suas funcionalidades, como gerenciamento de aulas, materiais didáticos e avaliações.  
+**Descrição:** O caso de uso descreve o processo pelo qual novos usuários (alunos ou professores) podem se cadastrar na plataforma educacional para acessar suas funcionalidades, como gerenciamento de aulas, materiais didáticos e avaliações.  
 
-**Objetivo**:Permitir que novos usuários se registrem na plataforma de maneira prática e segura, fornecendo informações pessoais e criando credenciais de acesso.  
+**Objetivo:** Permitir que novos usuários se registrem na plataforma de maneira prática e segura, fornecendo informações pessoais e criando credenciais de acesso.  
 
 **Atores Envolvidos**  
 - **Usuário**: Aluno ou professor que deseja criar uma conta.    
@@ -37,38 +37,32 @@
 
 **Email já cadastrado**  
 1. Se o email informado já estiver associado a outro usuário, o sistema exibe a mensagem: **"Este email já está cadastrado. Tente fazer login ou recuperar sua senha."**.  
-2. O processo de cadastro é interrompido.  
+2. O processo de cadastro é interrompido. 
 
-**Pós-condições***  
+**Pré-requisitos**  
+
+- O email e CPF fornecidos não podem estar vinculados a um cadastro existente no sistema.     
+ 
+
+**Resultados Esperados***  
 - O usuário será registrado na plataforma com um perfil (Aluno ou Professor).  
 - As informações do cadastro estarão armazenadas no banco de dados e disponíveis para futuras autenticações.  
 
-**Requisitos Funcionais Atendidos**  
+**Requisitos e Restrições**  
 - Cadastro de novos usuários.  
-- Validação de dados de entrada (email, CPF, senha).  
-
-**Cenários de Exemplo**  
-
-**Cenário 1**: Cadastro bem-sucedido  
-**Entrada**: Nome: João Silva, Email: joao@email.com, CPF: 123.456.789-09, Senha: @Senha123  
-**Resultado esperado**: O sistema exibe a mensagem **"Cadastro realizado com sucesso!"** e redireciona para a página de login.  
-
-**Cenário 2**: CPF inválido  
-**Entrada**: Nome: João Silva, Email: joao@email.com, CPF: 123.456.789-00, Senha: @Senha123  
-**Resultado esperado**: O sistema exibe a mensagem **"CPF inválido. Por favor, insira um CPF válido."**.  
-**Notas e Considerações**   
-- Emails deverão seguir o padrão **nome@dominio.com**.  
+- Validação de dados de entrada (email, CPF, senha).   
 
 ---
 
 ## Adicionar Tarefa para uma Turma
 
-**Identificação**
+**Descrição:** Este caso de uso descreve o processo pelo qual um professor adiciona uma nova tarefa para uma turma, especificando detalhes como título, descrição, prazo e anexos.
 
-- **Nome:** Adicionar Tarefa para uma Turma
-- **Ator Principal:** Professor
-- **Atores Secundários:** Sistema Educacional, Banco de Dados
-- **Descrição:** Este caso de uso descreve o processo pelo qual um professor adiciona uma nova tarefa para uma turma, especificando detalhes como título, descrição, prazo e anexos.
+**Objetivo:** Permitir que o professor registre e gerencie tarefas para suas turmas, proporcionando clareza e organização no acompanhamento de atividades acadêmicas pelos alunos.
+
+**Atores Envolvidos**
+
+- **Professor:** Professor que deseja enviar uma nova tarefa aos seus alunos de uma turma específica 
 
 **Fluxo Principal**
 
@@ -110,19 +104,20 @@
 2. O sistema redireciona o professor para a tela de login.
 3. Após novo login, o sistema permite continuar o processo de onde parou.
 
-**Requisitos Especiais**
-
-- O sistema deve permitir anexos com tamanho máximo de 10 MB.
-- Notificações para os alunos devem ser enviadas instantaneamente após o cadastro da tarefa.
-- O formulário deve validar os dados em tempo real para facilitar a correção de erros.
-
-**Pré-condições**
+**Pré-requisitos**
 
 - O professor deve estar autenticado no sistema.
 - A turma selecionada deve estar cadastrada e ativa no sistema.
 
-**Pós-condições**
+**Resultados Esperados**
+
 - A tarefa é registrada no banco de dados e vinculada à turma selecionada.
 - Os alunos são notificados sobre a nova tarefa.
+
+**Requisitos e Restrições**
+
+- O sistema deve permitir anexos com tamanho máximo de 10 MB (por exemplo).
+- Notificações para os alunos devem ser enviadas instantaneamente após o cadastro da tarefa.
+- O formulário deve validar os dados em tempo real para facilitar a correção de erros.
 
 ---
