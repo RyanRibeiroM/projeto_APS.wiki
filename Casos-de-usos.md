@@ -86,19 +86,19 @@
 
 **Fluxos Alternativos**
 
-**A1: Dados inválidos no formulário**
+**Dados inválidos no formulário**
 
 1. O sistema detecta campos obrigatórios não preenchidos ou dados inválidos.
 2. O sistema exibe mensagens de erro indicando os problemas.
 3. O professor corrige os dados e tenta salvar novamente.
 
-**A2: Falha no upload de anexos**
+**Falha no upload de anexos**
 
 1. O sistema detecta falha no envio de um ou mais anexos.
 2. O sistema exibe uma mensagem informando o problema.
 3. O professor pode tentar o envio novamente ou optar por salvar a tarefa sem anexos.
 
-**A3: Sessão expirada**
+**Sessão expirada**
 
 1. A sessão do professor expira antes de salvar a tarefa.
 2. O sistema redireciona o professor para a tela de login.
