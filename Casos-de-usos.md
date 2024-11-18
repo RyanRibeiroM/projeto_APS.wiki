@@ -2,11 +2,9 @@
 
 ## Cadastro de Usuário
 
-**Descrição**
-O caso de uso descreve o processo pelo qual novos usuários (alunos ou professores) podem se cadastrar na plataforma educacional para acessar suas funcionalidades, como gerenciamento de aulas, materiais didáticos e avaliações.  
+**Descrição**:O caso de uso descreve o processo pelo qual novos usuários (alunos ou professores) podem se cadastrar na plataforma educacional para acessar suas funcionalidades, como gerenciamento de aulas, materiais didáticos e avaliações.  
 
-**Objetivo** 
-Permitir que novos usuários se registrem na plataforma de maneira prática e segura, fornecendo informações pessoais e criando credenciais de acesso.  
+**Objetivo**:Permitir que novos usuários se registrem na plataforma de maneira prática e segura, fornecendo informações pessoais e criando credenciais de acesso.  
 
 **Atores Envolvidos**  
 - **Usuário**: Aluno ou professor que deseja criar uma conta.    
