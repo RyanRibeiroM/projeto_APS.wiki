@@ -167,3 +167,5 @@
 - O sistema deve fazer a gestão de prazo, identificando envios feitos após o prazo final.
 - Deve-se garantir que apenas professores autenticados e responsáveis pela disciplina possam corrigir atividades.
 - Para o sistema cabe a função de validar os arquivos enviados, pois deve-se aceitar apenas formatos de arquivo suportados (por exemplo, PDF, DOCX, ou imagens).
+
+---
