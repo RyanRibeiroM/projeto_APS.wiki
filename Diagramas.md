@@ -10,8 +10,8 @@
 
 ### Inscrição de Aluno na turma
 
-![Inscrição de Aluno na turma](https://github.com/RyanRibeiroM/projeto_APS/blob/main/imagens/inscriçãoTurma.png)
+![Inscrição de Aluno na turma](https://github.com/RyanRibeiroM/projeto_APS/blob/main/imagens/inserirTurma.png)
 
 ### Realização de Avaliação Online
 
-![Realização de Avaliação Online](https://github.com/RyanRibeiroM/projeto_APS/blob/main/imagens/avaliaçãoOnline.png)
+![Realização de Avaliação Online](https://github.com/RyanRibeiroM/projeto_APS/blob/main/imagens/avaliacaoOnline.png)
