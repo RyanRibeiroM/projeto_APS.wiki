@@ -169,3 +169,26 @@
 - Para o sistema cabe a função de validar os arquivos enviados, pois deve-se aceitar apenas formatos de arquivo suportados (por exemplo, PDF, DOCX, ou imagens).
 
 ---
+
+
+## Inscrição do Aluno em uma turma
+
+**Descrição:** O caso de uso descreve o processo pelo qual um aluno pode se inscrever em uma turma utilizando um código único, gerado pelo professor. Além disso, são abordados métodos alternativos de inscrição, como uso de link ou inserção manual do aluno pelo professor.
+
+**Objetivo:** Permitir que os alunos se inscrevam em turmas de forma prática e segura, utilizando diferentes métodos de ingresso disponibilizados pelo professor.
+
+**Atores Envolvidos**
+- **Aluno:** Aluno que deseja ingressar na turma.
+- **Professor**: Responsável por gerar os métodos de inscrição.
+
+**Fluxo Principal**
+1. O aluno acessa a plataforma e realiza o login com suas credenciais.
+2. O sistema redireciona o aluno para a página inicial do painel.
+3. O aluno seleciona a opção "Ingressar em uma turma".
+4. O sistema solicita que o aluno insira o código único da turma fornecido pelo professor.
+5. O aluno digita o código e confirma.
+5. O sistema valida o código:
+        - Verifica se o código corresponde a uma turma ativa.
+5. O aluno digita o código e confirma.
+5. O aluno digita o código e confirma.
+	- O aluno também poderá ver a nota e os comentários acessando a seção da atividade na plataforma.
