@@ -195,21 +195,22 @@
 8. O aluno é redirecionado para a página da turma.
 
 **Fluxos Alternativos**
+
 **1. Inscrição por link compartilhado:**
-* 1.1. O professor fornece ao aluno um link direto para inscrição na turma.
-* 1.2. O aluno acessa o link, e o sistema solicita confirmação da inscrição.
-* 1.3. O sistema valida os dados e registra o aluno na turma.
-* 1.4. Mensagem exibida: "Você foi inscrito na turma com sucesso!".
+* O professor fornece ao aluno um link direto para inscrição na turma.
+* O aluno acessa o link, e o sistema solicita confirmação da inscrição.
+* O sistema valida os dados e registra o aluno na turma.
+* Mensagem exibida: "Você foi inscrito na turma com sucesso!".
 
 **2. Inscrição manual pelo professor:**
-* 2.1. O professor acessa o painel da turma e insere os dados do aluno manualmente (nome e e-mail).
-* 2.2. O sistema envia uma notificação ao aluno informando que ele foi adicionado à turma.
-* 2.3. O aluno poderá visualizar a turma diretamente em seu painel após login.
+* O professor acessa o painel da turma e insere os dados do aluno manualmente (nome e e-mail).
+* O sistema envia uma notificação ao aluno informando que ele foi adicionado à turma.
+* O aluno poderá visualizar a turma diretamente em seu painel após login.
 
 **3. Código inválido ou já utilizado:**
-* 3.1. Caso o código informado seja inválido ou já tenha sido utilizado, o sistema exibe a mensagem:
+* Caso o código informado seja inválido ou já tenha sido utilizado, o sistema exibe a mensagem:
 * "_Código inválido ou você já está inscrito nesta turma. Verifique e tente novamente._"
-* 3.2. O processo é interrompido, e o aluno pode tentar novamente ou buscar outro método de inscrição.
+* O processo é interrompido, e o aluno pode tentar novamente ou buscar outro método de inscrição.
 
 **Pré-requisitos**
 - O aluno deve estar autenticado na plataforma.
@@ -257,18 +258,19 @@
 12. O sistema exibe a confirmação: "_Avaliação enviada com sucesso!_" e o aluno é redirecionado para o painel.
 
 **Fluxos Alternativos**
+
 **1. Avaliação indisponível:**
-* 1.1. Caso a avaliação não esteja liberada (ex.: fora do prazo ou o aluno já tenha realizado), o sistema exibe a mensagem:
+* Caso a avaliação não esteja liberada (ex.: fora do prazo ou o aluno já tenha realizado), o sistema exibe a mensagem:
 "_Avaliação indisponível. Verifique o prazo ou entre em contato com o suporte._"
-* 1.2. O processo é interrompido.
+* O processo é interrompido.
 
 **2. Interrupção na conexão:**
-* 2.1. Caso o aluno perca a conexão durante a avaliação, o sistema armazena automaticamente as respostas já enviadas.
-* 2.2. Quando o aluno reconectar, poderá continuar a avaliação no ponto onde parou (se o prazo ainda for válido).
+* Caso o aluno perca a conexão durante a avaliação, o sistema armazena automaticamente as respostas já enviadas.
+* Quando o aluno reconectar, poderá continuar a avaliação no ponto onde parou (se o prazo ainda for válido).
 
 **3. Tempo limite atingido:**
-* 3.1. Se o tempo limite for atingido, o sistema encerra a avaliação automaticamente e envia as respostas do aluno.
-* 3.2. Uma mensagem é exibida: "_O tempo limite foi atingido. Avaliação encerrada e respostas enviadas automaticamente._"
+* Se o tempo limite for atingido, o sistema encerra a avaliação automaticamente e envia as respostas do aluno.
+* Uma mensagem é exibida: "_O tempo limite foi atingido. Avaliação encerrada e respostas enviadas automaticamente._"
 
 **Pré-requisitos**
 - O aluno deve estar autenticado na plataforma.
