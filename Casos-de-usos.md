@@ -191,12 +191,96 @@
         - Verifica se o código corresponde a uma turma ativa.
         - Confirma se o aluno ainda não está inscrito na turma.
 7. Caso o código seja válido, o sistema registra o aluno na turma e exibe a mensagem:
-"Inscrição realizada com sucesso!"
+"_Inscrição realizada com sucesso!_"
 8. O aluno é redirecionado para a página da turma.
 
 **Fluxos Alternativos**
-1. Inscrição por link compartilhado:
-**O professor fornece ao aluno um link direto para inscrição na turma.**
-**O aluno acessa o link, e o sistema solicita confirmação da inscrição.**
-**O sistema valida os dados e registra o aluno na turma.**
-**Mensagem exibida: "Você foi inscrito na turma com sucesso!".**
+**1. Inscrição por link compartilhado:**
+1. O professor fornece ao aluno um link direto para inscrição na turma.
+2. O aluno acessa o link, e o sistema solicita confirmação da inscrição.
+3. O sistema valida os dados e registra o aluno na turma.
+4. Mensagem exibida: "Você foi inscrito na turma com sucesso!".
+
+**2. Inscrição manual pelo professor:**
+1. O professor acessa o painel da turma e insere os dados do aluno manualmente (nome e e-mail).
+2. O sistema envia uma notificação ao aluno informando que ele foi adicionado à turma.
+3. O aluno poderá visualizar a turma diretamente em seu painel após login.
+
+**3. Código inválido ou já utilizado:**
+1. Caso o código informado seja inválido ou já tenha sido utilizado, o sistema exibe a mensagem:
+"_Código inválido ou você já está inscrito nesta turma. Verifique e tente novamente._"
+2. O processo é interrompido, e o aluno pode tentar novamente ou buscar outro método de inscrição.
+
+**Pré-requisitos**
+- O aluno deve estar autenticado na plataforma.
+- O código, link ou inscrição manual deve ser gerado previamente pelo professor.
+
+**Resultado esperado**
+- O aluno será inscrito com sucesso na turma selecionada.
+- O sistema registrará a inscrição no banco de dados e exibirá a turma no painel do aluno.
+- O aluno terá acesso ao conteúdo e atividades da turma.
+
+**Requisitos e restrições**
+- Validação do código ou link para garantir autenticidade.
+- Verificação de turmas ativas e permissões de inscrição.
+- Notificação ao aluno em caso de inscrição manual realizada pelo professor.
+
+--
+
+
+## Realização de Avaliação Online
+
+**Descrição:** O caso de uso descreve o processo pelo qual usuários (alunos ou professores) podem realizar uma avaliação online na plataforma educacional, acessando as questões, enviando respostas e recebendo um feedback automático ou manual.
+
+**Objetivo:** Permitir que os usuários realizem avaliações de forma prática, segura e eficiente, garantindo a integridade dos resultados.
+
+**Atores Envolvidos**
+- **Usuário:** Aluno que realiza a avaliação.
+- **Sistema:** Plataforma educacional que gerencia e avalia as respostas.
+
+**Fluxo Principal**
+1. O aluno acessa a plataforma e realiza o login com suas credenciais.
+2. O sistema redireciona o aluno para a página inicial do painel.
+3. O aluno seleciona a opção "Minhas Avaliações".
+4. O sistema exibe a lista de avaliações disponíveis.
+5. O aluno seleciona a avaliação desejada.
+6. O sistema verifica a disponibilidade da avaliação:
+        - Se a avaliação estiver liberada, exibe as instruções gerais, como tempo limite e número de questões.
+7. O aluno confirma o início da avaliação.
+8. O sistema inicia o cronômetro e exibe as questões:
+        - As questões são exibidas uma de cada vez ou todas em uma única página, dependendo da configuração.
+9. O aluno responde cada questão e avança para a próxima até concluir todas as questões.
+10. O aluno finaliza a avaliação clicando no botão "Enviar Avaliação".
+11. O sistema processa as respostas:
+        - Para questões de múltipla escolha, fornece feedback automático.
+        - Para questões discursivas, notifica que o resultado será liberado após avaliação manual.
+12. O sistema exibe a confirmação: "_Avaliação enviada com sucesso!_" e o aluno é redirecionado para o painel.
+
+**Fluxos Alternativos**
+**1. Avaliação indisponível:**
+1. Caso a avaliação não esteja liberada (ex.: fora do prazo ou o aluno já tenha realizado), o sistema exibe a mensagem:
+"_Avaliação indisponível. Verifique o prazo ou entre em contato com o suporte._"
+2. O processo é interrompido.
+
+**2. Interrupção na conexão:**
+1. Caso o aluno perca a conexão durante a avaliação, o sistema armazena automaticamente as respostas já enviadas.
+2. Quando o aluno reconectar, poderá continuar a avaliação no ponto onde parou (se o prazo ainda for válido).
+
+**3. Tempo limite atingido:**
+1. Se o tempo limite for atingido, o sistema encerra a avaliação automaticamente e envia as respostas do aluno.
+2. Uma mensagem é exibida: "_O tempo limite foi atingido. Avaliação encerrada e respostas enviadas automaticamente._"
+
+**Pré-requisitos**
+- O aluno deve estar autenticado na plataforma.
+- A avaliação deve estar liberada e dentro do prazo estipulado.
+- O aluno deve ter conexão estável à internet.
+
+**Resultado esperado**
+- O aluno realiza e envia a avaliação com sucesso.
+- As respostas são armazenadas no banco de dados para análise e feedback.
+- O sistema exibe o resultado automaticamente (se aplicável) ou notifica o aluno sobre o prazo de avaliação manual.
+
+**Requisitos e restrições**
+- Validação de login e permissões para acessar a avaliação.
+- Cronômetro para monitorar o tempo limite da avaliação.
+- Salvamento automático de respostas a cada questão respondida.
