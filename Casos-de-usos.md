@@ -187,8 +187,16 @@
 3. O aluno seleciona a opção "Ingressar em uma turma".
 4. O sistema solicita que o aluno insira o código único da turma fornecido pelo professor.
 5. O aluno digita o código e confirma.
-5. O sistema valida o código:
+6. O sistema valida o código:
         - Verifica se o código corresponde a uma turma ativa.
-5. O aluno digita o código e confirma.
-5. O aluno digita o código e confirma.
-	- O aluno também poderá ver a nota e os comentários acessando a seção da atividade na plataforma.
+        - Confirma se o aluno ainda não está inscrito na turma.
+7. Caso o código seja válido, o sistema registra o aluno na turma e exibe a mensagem:
+"Inscrição realizada com sucesso!"
+8. O aluno é redirecionado para a página da turma.
+
+**Fluxos Alternativos**
+1. Inscrição por link compartilhado:
+**O professor fornece ao aluno um link direto para inscrição na turma.**
+**O aluno acessa o link, e o sistema solicita confirmação da inscrição.**
+**O sistema valida os dados e registra o aluno na turma.**
+**Mensagem exibida: "Você foi inscrito na turma com sucesso!".**
