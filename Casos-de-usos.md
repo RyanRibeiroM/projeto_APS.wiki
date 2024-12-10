@@ -209,7 +209,7 @@
 
 **3. Código inválido ou já utilizado:**
 * Caso o código informado seja inválido ou já tenha sido utilizado, o sistema exibe a mensagem:
-* "_Código inválido ou você já está inscrito nesta turma. Verifique e tente novamente._"
+"_Código inválido ou você já está inscrito nesta turma. Verifique e tente novamente._"
 * O processo é interrompido, e o aluno pode tentar novamente ou buscar outro método de inscrição.
 
 **Pré-requisitos**
