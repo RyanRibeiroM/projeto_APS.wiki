@@ -32,15 +32,15 @@ Permitir que novos usuários se registrem na plataforma de maneira prática e se
 
 **Fluxos Alternativos**  
 
-### Dados inválidos no formulário  
+**Dados inválidos no formulário**  
 1. Caso o sistema identifique um erro em algum campo (ex.: senha fraca), exibe uma mensagem de erro específica ao usuário.  
 2. O sistema permite que o usuário corrija os campos incorretos e tente novamente.  
 
-### Email já cadastrado  
+**Email já cadastrado** 
 1. Se o email informado já estiver associado a outro usuário, o sistema exibe a mensagem: **"Este email já está cadastrado. Tente fazer login ou recuperar sua senha."**.  
 2. O processo de cadastro é interrompido. 
 
-### Matrícula já cadastrada 
+**Matrícula já cadastrada** 
 1. Se a matrícula informado já estiver associado a outro usuário, o sistema exibe a mensagem: **"Este Matrícula já está cadastrada. Tente fazer login ou recuperar sua senha."**.  
 2. O processo de cadastro é interrompido.   
 
