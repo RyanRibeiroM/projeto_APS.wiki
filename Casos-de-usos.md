@@ -1,29 +1,30 @@
 # Casos de usos 
 
-## Cadastro de Usuário
+## Cadastro de Usuário  
 
-**Descrição:** O caso de uso descreve o processo pelo qual novos usuários (alunos ou professores) podem se cadastrar na plataforma educacional para acessar suas funcionalidades, como gerenciamento de aulas, materiais didáticos e avaliações.  
+**Descrição:**  
+O caso de uso descreve o processo pelo qual novos usuários (alunos ou professores) podem se cadastrar na plataforma educacional para acessar suas funcionalidades, como gerenciamento de aulas, materiais didáticos e avaliações.  
 
-**Objetivo:** Permitir que novos usuários se registrem na plataforma de maneira prática e segura, fornecendo informações pessoais e criando credenciais de acesso.  
+**Objetivo:**  
+Permitir que novos usuários se registrem na plataforma de maneira prática e segura, fornecendo informações pessoais e criando credenciais de acesso.  
 
 **Atores Envolvidos**  
-- **Usuário**: Aluno ou professor que deseja criar uma conta.    
+- **Usuário**: Aluno ou professor que deseja criar uma conta.  
 
-**Fluxo Principal** 
+**Fluxo Principal**  
 
 1. O usuário acessa a página inicial da plataforma e seleciona a opção **"Cadastre-se"**.  
 2. O sistema exibe um formulário de cadastro com os seguintes campos:  
    - Nome completo  
    - Email  
-   - CPF  
    - Data de nascimento  
    - Tipo de usuário (Aluno ou Professor)  
+   - **Se for Aluno:** Matrícula  
    - Senha  
    - Confirmação de senha  
 3. O usuário preenche todos os campos obrigatórios.  
 4. O sistema valida os dados fornecidos:  
    - Verifica a formatação do email.  
-   - Confirma se o CPF é válido.  
    - Garante que a senha atende aos critérios de segurança (mínimo de 8 caracteres, pelo menos 1 número e 1 caractere especial).  
    - Confirma que a senha e a confirmação coincidem.  
 5. Caso os dados estejam corretos, o sistema armazena as informações no banco de dados e exibe uma mensagem de sucesso: **"Cadastro realizado com sucesso!"**.  
@@ -31,26 +32,29 @@
 
 **Fluxos Alternativos**  
 
-**Dados inválidos no formulário** 
-1. Caso o sistema identifique um erro em algum campo (ex.: CPF inválido ou senha fraca), exibe uma mensagem de erro específica ao usuário.  
+### Dados inválidos no formulário  
+1. Caso o sistema identifique um erro em algum campo (ex.: senha fraca), exibe uma mensagem de erro específica ao usuário.  
 2. O sistema permite que o usuário corrija os campos incorretos e tente novamente.  
 
-**Email já cadastrado**  
+### Email já cadastrado  
 1. Se o email informado já estiver associado a outro usuário, o sistema exibe a mensagem: **"Este email já está cadastrado. Tente fazer login ou recuperar sua senha."**.  
 2. O processo de cadastro é interrompido. 
 
-**Pré-requisitos**  
+### Matrícula já cadastrada 
+1. Se a matrícula informado já estiver associado a outro usuário, o sistema exibe a mensagem: **"Este Matrícula já está cadastrada. Tente fazer login ou recuperar sua senha."**.  
+2. O processo de cadastro é interrompido.   
 
-- O email e CPF fornecidos não podem estar vinculados a um cadastro existente no sistema.     
- 
+**Pré-requisitos:**  
+- O email fornecido não pode estar vinculado a um cadastro existente no sistema.  
+- Para Alunos, a matrícula deve ser fornecida.  
 
-**Resultados Esperados***  
+**Resultados Esperados:**  
 - O usuário será registrado na plataforma com um perfil (Aluno ou Professor).  
 - As informações do cadastro estarão armazenadas no banco de dados e disponíveis para futuras autenticações.  
 
-**Requisitos e Restrições**  
+**Requisitos e Restrições:**  
 - Cadastro de novos usuários.  
-- Validação de dados de entrada (email, CPF, senha).   
+- Validação de dados de entrada (email, senha, matrícula para Alunos).  
 
 ---
 
