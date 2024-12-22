@@ -42,6 +42,7 @@ class TarefaDAO {
         echo "Tarefa '$titulo' salva no banco.<br>";
     }
 }
+```
 
 #### **DAO(Data Access Object)**
 O DAO separa a lógica de acesso aos dados da lógica de negócios, centralizando o acesso às operações do banco de dados.
