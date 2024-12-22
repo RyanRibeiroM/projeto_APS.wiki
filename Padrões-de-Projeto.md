@@ -1,5 +1,3 @@
-# Padrões de Projeto
-
 ## Introdução
 Este documento apresenta os padrões de projeto implementados no sistema. O sistema foi estruturado para explorar o máximo possível o uso de boas práticas de design, seguindo os requisitos estabelecidos.
 
